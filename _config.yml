@@ -16,7 +16,7 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
 
-permalink: /:year/:month/:day/:link/
+permalink: /:year/:month/:day/:url
 
 # Theme-specific settings
 
